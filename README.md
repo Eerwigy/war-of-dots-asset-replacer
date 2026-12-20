@@ -1,6 +1,8 @@
 # War of Dots asset replacer
 Small script that allows you to use custom skins and wallpaper in War of Dots
 
+This version is for Windows Powershell, there is a linux version made by Imploding Potatoz here
+https://github.com/Exploding-Potatozz-studio/War-of-Dots-custom-assets-
 # Usage
 Create a new folder and add the script to the folder.
 
